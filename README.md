@@ -41,7 +41,8 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [LosslessCut](https://github.com/mifi/lossless-cut) | open-source | Windows, macOS, Linux | Trim long recordings instantly without re-encoding quality loss. | Anyone cutting highlights from long footage | 2026-12-17 |
 | [Whisper](https://github.com/openai/whisper) | open-source | Windows, macOS, Linux | Run speech recognition locally as a scriptable step in a caption pipeline. | Developers automating subtitle generation | 2026-12-17 |
 | [SpokesX Multilingual Video Localization Calculator](https://www.spokesx.com/tools/multilingual-video-localization-calculator) | free | Web | Models 8-locale Latin and CJK script expansion, spoken duration trim targets, and 9:16 caption CPL safe-zone caps locally before rendering multi-market videos. | Indie creators and lean teams adapting short-form videos across international markets | 2026-12-18 |
-| [SpokesX Video Thumbnail & Poster Contrast Checker](https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker) | free | Web | Audits WCAG 2.2 AA/AAA title contrast across 16:9, 9:16, 4:5, and 1:1 safe zones and generates zero-CLS HTML5 poster markup locally without uploading files. | Indie creators and web teams shipping accessible video thumbnails and HTML5 posters | 2026-12-18 |
+| [SpokesX Video Thumbnail & Poster Contrast Checker](https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker) | free | Web | Audits WCAG 2.2 AA/AAA title contrast across 16:9, 9:16, 4:5, and 1:1 safe zones and generates zero-CLS HTML5 poster markup locally without uploading files. | Indie creators and web teams shipping accessible video thumbnails and HTML5 posters | 2026-12-19 |
+| [Qiayan Subtitle Cues to Timed JSONL](https://tools.qiayanai.com/tools/subtitle-cues-to-timed-jsonl/) | free | Web | Turn SRT or WebVTT cues into timed JSONL chunks so editors can index transcripts without losing the source timing. | Video editors building a searchable transcript index | 2026-12-19 |
 
 ### Write novels
 
@@ -63,7 +64,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [Playgama](https://developer.playgama.com) | revenue-share | Web | Upload once with one SDK and syndicate to a partner portal network. | Devs who want many portals from one build | 2026-12-17 |
 | [GameDistribution](https://gamedistribution.com) | revenue-share | Web | Syndicate an HTML5 game to publisher sites through their SDK. | Devs adding one more non-exclusive channel | 2026-12-17 |
 | [Y8](https://developer.y8.com) | revenue-share | Web | List browser games on a long-running portal with ad revenue share. | Casual game developers diversifying portals | 2026-12-17 |
-| [FairValid](https://fairvalid.com/) | freemium | Web, REST API, MCP | Check creator mailing-list addresses before exporting an email campaign while preserving each original CSV row. | Independent creators preparing subscriber lists | 2026-12-18 |
+| [FairValid](https://fairvalid.com/) | freemium | Web, REST API, MCP | Check creator mailing-list addresses before exporting an email campaign while preserving each original CSV row. | Independent creators preparing subscriber lists | 2026-12-19 |
 
 ### Data & ledgers
 
