@@ -63,6 +63,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [Playgama](https://developer.playgama.com) | revenue-share | Web | Upload once with one SDK and syndicate to a partner portal network. | Devs who want many portals from one build | 2026-12-17 |
 | [GameDistribution](https://gamedistribution.com) | revenue-share | Web | Syndicate an HTML5 game to publisher sites through their SDK. | Devs adding one more non-exclusive channel | 2026-12-17 |
 | [Y8](https://developer.y8.com) | revenue-share | Web | List browser games on a long-running portal with ad revenue share. | Casual game developers diversifying portals | 2026-12-17 |
+| [FairValid](https://fairvalid.com/) | freemium | Web, REST API, MCP | Check creator mailing-list addresses before exporting an email campaign while preserving each original CSV row. | Independent creators preparing subscriber lists | 2026-12-18 |
 
 ### Data & ledgers
 
