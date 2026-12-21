@@ -90,6 +90,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | open-source | Codex, Claude Code, Cursor | Add production-grade engineering workflows to a coding agent. | Web developers shipping with agents | 2026-12-17 |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | open-source | Codex, Claude Code, Cursor | Apply React and web-design best practices through agent skills. | Frontend developers using agents | 2026-12-17 |
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | open-source | Codex, Claude Code, Cursor | Install a large all-in-one agent harness and skill toolbox at once. | Power users who want everything pre-wired | 2026-12-17 |
+| [Maestro Video Skill](https://github.com/AceDataCloud/Skills/tree/main/skills/maestro-video) | paid | Claude Code, Codex | Turn a brief and approved reference media into a captioned draft and revise the same production by task ID. | Independent creators producing narrated video drafts from a brief | 2026-12-21 |
 <!-- TOOLS:END -->
 
 ## Our projects
