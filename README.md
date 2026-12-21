@@ -28,6 +28,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [Three.js](https://threejs.org) | open-source | Web | Add 3D scenes to the browser without writing raw WebGL. | Web developers making 3D games or showcases | 2026-12-17 |
 | [PlayCanvas](https://playcanvas.com) | freemium | Web | Edit and publish 3D web games from a browser-based editor. | Teams that want cloud editing for 3D web projects | 2026-12-17 |
 | [Construct](https://www.construct.net/) | freemium | Web | Prototype 2D games quickly with event sheets in the browser. | Non-programmers and rapid prototypers | 2026-12-17 |
+| [LDtk](https://ldtk.io/) | open-source | Windows, macOS, Linux | Design 2D levels with auto-tiling and typed entities, then export JSON/PNG for your engine. | 2D indie devs making platformer or top-down games | 2026-12-21 |
 
 ### Video & captions
 
@@ -81,6 +82,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [Metabase](https://github.com/metabase/metabase) | open-source | Web, Self-hosted | Turn your own database of sales/plays into dashboards without writing SQL. | Indies keeping earnings data in a database | 2026-12-17 |
 | [PostHog](https://github.com/PostHog/posthog) | freemium | Web, Self-hosted | Combine product analytics, funnels, replay and feature flags in one platform. | Tool/game makers measuring in-product behavior | 2026-12-17 |
 | [Apache Superset](https://github.com/apache/superset) | open-source | Web, Self-hosted | Explore SQL data and build charts when spreadsheets stop scaling. | Data-heavy creators with a warehouse | 2026-12-17 |
+| [GoatCounter](https://www.goatcounter.com/) | open-source | Web, Self-hosted | Count pageviews and referrers with a lightweight, privacy-friendly analytics tool, hosted free for reasonable use or self-hosted. | Indie creators who want simple traffic stats without tracking visitors | 2026-12-21 |
 
 ### Agent skills
 
