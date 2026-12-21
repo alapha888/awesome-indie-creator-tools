@@ -49,6 +49,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [auto-editor](https://github.com/WyattBlue/auto-editor) | open-source | Windows, macOS, Linux | Automatically cuts silent or static sections by audio loudness/motion (Unlicense, public domain); exports timelines for Premiere Pro, DaVinci Resolve, Shotcut and Kdenlive | Video creators who want silence/dead-air removed automatically before manual editing | 2026-12-20 |
 | [Vibe](https://github.com/thewh1teagle/vibe) | open-source | Windows, macOS, Linux | Local offline transcription with Whisper-family models (MIT); exports SRT/VTT/TXT/DOCX with speaker diarization, no account or upload | Creators who need offline transcripts/subtitles without uploading audio | 2026-12-20 |
 | [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | open-source | CLI, MCP | Trim supplied gameplay or product-demo footage, add captions and render a reviewable MP4 from an editable project folder. | Indie creators who already use a coding agent | 2026-12-21 |
+| [YouTube Transcript Export](https://microsoftedge.microsoft.com/addons/detail/glplffbabkidmgboinalcdjelenheall) | freemium | Microsoft Edge | Export a YouTube video's existing caption track to TXT, Markdown, SRT or VTT locally in the browser, with no account and no upload; it does not transcribe audio when no captions exist. | Creators who need a video's existing captions as a local file for notes, quotes or editing | 2026-12-22 |
 
 ### Write novels
 
